@@ -10,4 +10,4 @@ portfolio project using HTML5 and CSS and Github Actions with CI and CD
 
 
 Portfolio Deployed Link:
-[![Portfolio Deployed Link](https://shields.io)](https://cs-wallah.github.io/Masih_Code_Academy.io/)
+[![Portfolio Deployed Link](https://shields.io/badge/:Live)](https://cs-wallah.github.io/Masih_Code_Academy.io/)
